@@ -133,3 +133,6 @@ alembic/versions/*.py
 
 # Docker
 .dockerignore
+# local volumes
+minio_data/
+
